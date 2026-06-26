@@ -1,0 +1,567 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="GTA Direct Windows & Doors - Premium window and door installation services in Toronto and the Greater Toronto Area">
+    <title>GTA Direct Windows & Doors | Toronto Window & Door Installation</title>
+    <style>
+        :root {
+            --primary: #b70d09;  /* Red */
+            --secondary: #3a3a3a; /* Dark gray */
+            --accent: #ffffff;   /* White accent */
+            --light: #f8f9fa;
+            --dark: #333333;
+            --text-light: #ffffff;
+            --text-dark: #3a3a3a;
+        }
+        body {
+            font-family: 'Roboto', sans-serif;
+            line-height: 1.6;
+            color: var(--text-dark);
+            margin: 0;
+            padding: 0;
+            background-color: #ffffff;
+        }
+        header {
+            background: var(--secondary);
+            padding: 1rem 0;
+            position: sticky;
+            top: 0;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        .header-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .logo {
+            font-weight: 700;
+            font-size: 1.5rem;
+            color: var(--text-light);
+        }
+        .logo span {
+            color: var(--primary);
+        }
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 2rem;
+        }
+        nav a {
+            color: var(--text-light);
+            text-decoration: none;
+            font-weight: 500;
+            text-transform: uppercase;
+            font-size: 0.9rem;
+            letter-spacing: 1px;
+            transition: color 0.3s ease;
+        }
+        nav a:hover {
+            color: var(--primary);
+        }
+        .hero {
+            background: linear-gradient(rgba(58,58,58,0.8), rgba(58,58,58,0.8)), url('https://gtadirectwindowsdoors.ca/wp-content/uploads/2025/06/young-workers-replacing-a-window-in-the-living-room.webp');
+            background-size: cover;
+            background-position: center;
+            color: var(--text-light);
+            padding: 6rem 0;
+            text-align: center;
+        }
+        .hero h2 {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+        .hero p {
+            font-size: 1.2rem;
+            max-width: 700px;
+            margin: 0 auto;
+        }
+        .btn {
+            display: inline-block;
+            background: var(--primary);
+            color: var(--text-light);
+            padding: 1rem 2rem;
+            border-radius: 4px;
+            text-decoration: none;
+            font-weight: bold;
+            margin-top: 2rem;
+            transition: all 0.3s ease;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            font-size: 0.9rem;
+        }
+        .btn:hover {
+            background: #9a0b07;
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(183,13,9,0.3);
+        }
+        section {
+            padding: 4rem 0;
+        }
+        h2 {
+            font-size: 2rem;
+            margin-bottom: 2rem;
+            text-align: center;
+            position: relative;
+            color: var(--secondary);
+        }
+        h2:after {
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80px;
+            height: 3px;
+            background-color: var(--primary);
+        }
+        .about-img {
+            display: block;
+            width: 100%;
+            max-width: 1000px;
+            margin: 0 auto 3rem;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            border-radius: 8px;
+        }
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+        .service-card {
+            background: var(--light);
+            padding: 2rem;
+            border-radius: 8px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            transition: all 0.3s ease;
+            border-top: 4px solid var(--primary);
+            text-align: center;
+        }
+        .service-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+        }
+        .service-card h3 {
+            color: var(--secondary);
+            margin-bottom: 1rem;
+        }
+        .service-card i {
+            font-size: 2.5rem;
+            color: var(--primary);
+            margin-bottom: 1rem;
+            display: block;
+        }
+        .contact-block {
+            background: var(--light);
+            padding: 3rem;
+            border-radius: 8px;
+            margin: 2rem 0;
+        }
+        .contact-info {
+            margin: 1.5rem 0;
+            font-size: 1.1rem;
+        }
+        .contact-info p {
+            margin-bottom: 0.8rem;
+        }
+        .map {
+            height: 400px;
+            margin: 2rem 0;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+        footer {
+            background: var(--secondary);
+            color: var(--text-light);
+            padding: 3rem 0 1rem;
+        }
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-bottom: 2rem;
+        }
+        .footer-section h3 {
+            color: var(--primary);
+            margin-bottom: 1.5rem;
+            font-size: 1.2rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        .footer-section p {
+            margin-bottom: 0.8rem;
+            opacity: 0.8;
+        }
+        .copyright {
+            text-align: center;
+            padding-top: 2rem;
+            border-top: 1px solid rgba(255,255,255,0.1);
+            opacity: 0.7;
+            font-size: 0.9rem;
+        }
+        @media (max-width: 768px) {
+            .header-container {
+                flex-direction: column;
+                text-align: center;
+            }
+            nav ul {
+                margin-top: 1.5rem;
+                gap: 1rem;
+            }
+            .hero {
+                padding: 4rem 0;
+            }
+            .hero h2 {
+                font-size: 2rem;
+            }
+            section {
+                padding: 3rem 0;
+            }
+        }
+    </style>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="container header-container">
+            <div class="logo">GTA <span>Direct</span></div>
+            <nav>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero" id="home">
+        <div class="container">
+            <h2>Premium Windows & Doors in Toronto</h2>
+            <p>Manufacturing, distributing and installing high-performance windows and doors across the GTA</p>
+            <a href="tel:6479664898" class="btn">Get a Free Estimate</a>
+        </div>
+    </section>
+
+    <section class="container">
+<h1>Windows and Doors Toronto – Complete Guide to Installation, Replacement, Energy Efficiency, and Home Value</h1>
+
+<p>
+When homeowners begin planning upgrades to improve comfort, energy efficiency, and property value, one of the most common searches they make is for <a href="https://gtadirectwindowsdoors.ca/" target="_blank">windows and doors toronto</a>. High-quality windows and doors are essential components of any home, impacting insulation, security, curb appeal, and long-term energy savings. In a city like Toronto, where weather conditions vary drastically between hot summers and cold winters, choosing the right windows and doors is especially important.
+</p>
+        <img src="https://gtadirectwindowsdoors.ca/wp-content/uploads/2025/06/young-workers-replacing-a-window-in-the-living-room.webp" alt="Modern windows and doors" class="about-img">
+        <div style="text-align: center; max-width: 800px; margin: 0 auto 3rem;">
+<p>
+Modern window and door systems are designed not only to enhance aesthetics but also to improve thermal performance, reduce noise pollution, and increase overall home comfort. Professional installation ensures that these benefits are fully achieved, making it a valuable investment for homeowners.
+</p>
+
+<h2>Why Windows and Doors Matter for Toronto Homes</h2>
+
+<p>
+Windows and doors play a crucial role in maintaining indoor comfort and energy efficiency. In Toronto’s climate, where temperatures can drop significantly in winter and rise in summer, poorly insulated windows and doors can lead to high energy bills and uncomfortable living conditions.
+</p>
+
+<p>
+High-performance windows help regulate indoor temperatures by reducing heat loss during winter and minimizing heat gain during summer. Similarly, well-installed doors prevent drafts and improve overall insulation.
+</p>
+
+<p>
+Beyond energy efficiency, windows and doors also contribute to home security, noise reduction, and architectural style. Choosing the right materials and designs can significantly improve both functionality and appearance.
+</p>
+
+<h2>Types of Windows Commonly Used in Toronto Homes</h2>
+
+<h3>1. Casement Windows</h3>
+
+<p>
+Casement windows are hinged at the side and open outward, providing excellent ventilation and energy efficiency. They create a tight seal when closed, making them ideal for Toronto’s cold winters.
+</p>
+
+<h3>2. Sliding Windows</h3>
+
+<p>
+Sliding windows operate horizontally and are easy to use. They are commonly installed in modern homes due to their simple design and space-saving functionality.
+</p>
+
+<h3>3. Awning Windows</h3>
+
+<p>
+Awning windows are hinged at the top and open outward, allowing ventilation even during light rain. They are often used in combination with other window types.
+</p>
+
+<h3>4. Double-Hung Windows</h3>
+
+<p>
+Double-hung windows feature two movable sashes that allow flexible ventilation options. They are popular in traditional and contemporary home designs.
+</p>
+
+<h3>5. Bay and Bow Windows</h3>
+
+<p>
+These windows extend outward from the home, creating additional interior space and enhancing natural light. They also add architectural elegance and curb appeal.
+</p>
+
+<h2>Types of Doors for Toronto Homes</h2>
+
+<h3>1. Entry Doors</h3>
+
+<p>
+Entry doors are the main access point of a home and play a key role in security and insulation. Modern entry doors are often made from steel, fiberglass, or wood composites for durability and energy efficiency.
+</p>
+
+<h3>2. Patio Doors</h3>
+
+<p>
+Patio doors connect indoor and outdoor living spaces. Sliding and French patio doors are popular options, offering both functionality and aesthetic appeal.
+</p>
+
+<h3>3. Storm Doors</h3>
+
+<p>
+Storm doors provide an extra layer of protection against harsh weather conditions while improving insulation and security.
+</p>
+
+<h3>4. Interior Doors</h3>
+
+<p>
+Interior doors help define spaces within the home and contribute to overall design consistency. They come in various styles, materials, and finishes.
+</p>
+
+<h2>Benefits of Upgrading Windows and Doors in Toronto</h2>
+
+<p>
+One of the biggest benefits of upgrading windows and doors is improved energy efficiency. Modern designs use advanced insulation technologies such as double or triple glazing, low-E coatings, and argon gas fills to reduce heat transfer.
+</p>
+
+<p>
+Another major benefit is enhanced home security. New doors and windows are equipped with stronger frames, advanced locking systems, and impact-resistant materials.
+</p>
+
+<p>
+Upgraded windows and doors also improve noise reduction, which is especially important in busy urban areas of Toronto where traffic and city noise can be disruptive.
+</p>
+
+<p>
+In addition, they significantly increase property value. Homes with modern, energy-efficient windows and doors are more attractive to potential buyers.
+</p>
+
+<h2>Energy Efficiency and Climate Considerations</h2>
+
+<p>
+Toronto experiences a wide range of temperatures throughout the year, making energy efficiency a top priority for homeowners. Poorly insulated windows and doors can lead to heat loss in winter and excessive cooling costs in summer.
+</p>
+
+<p>
+Energy-efficient windows help maintain stable indoor temperatures by reducing air leakage and improving insulation. Features such as double glazing and thermal frames contribute significantly to energy savings.
+</p>
+
+<p>
+Similarly, insulated doors prevent drafts and reduce energy waste, making homes more comfortable year-round.
+</p>
+
+<h2>Window and Door Installation Process</h2>
+
+<p>
+The installation process begins with an in-home assessment where professionals evaluate the current condition of windows and doors and take precise measurements.
+</p>
+
+<p>
+Next, homeowners choose the appropriate styles, materials, and energy-efficiency features based on their needs and budget.
+</p>
+
+<p>
+Once selections are made, the old windows or doors are carefully removed, and new units are installed with proper sealing and insulation to prevent air leakage.
+</p>
+
+<p>
+Final adjustments ensure smooth operation, proper alignment, and secure fitting. A professional installation is crucial for maximizing performance and longevity.
+</p>
+
+<h2>Signs You Need Window and Door Replacement</h2>
+
+<p>
+There are several signs that indicate it may be time to replace your windows and doors. One of the most common signs is drafts or noticeable temperature changes near windows and doors.
+</p>
+
+<p>
+Increased energy bills can also indicate poor insulation and inefficient windows or doors.
+</p>
+
+<p>
+Difficulty opening or closing windows and doors is another sign of wear and structural issues.
+</p>
+
+<p>
+Condensation between glass panes often indicates seal failure, which reduces energy efficiency and visibility.
+</p>
+
+<h2>Materials Used in Windows and Doors</h2>
+
+<h3>1. Vinyl</h3>
+
+<p>
+Vinyl is a popular material due to its affordability, durability, and low maintenance requirements. It provides good insulation and is resistant to moisture.
+</p>
+
+<h3>2. Wood</h3>
+
+<p>
+Wood offers a classic and elegant appearance but requires regular maintenance to prevent damage from moisture and weather conditions.
+</p>
+
+<h3>3. Aluminum</h3>
+
+<p>
+Aluminum is strong, lightweight, and modern in appearance. It is often used in commercial and contemporary residential designs.
+</p>
+
+<h3>4. Fiberglass</h3>
+
+<p>
+Fiberglass is highly durable and energy-efficient. It resists warping, cracking, and weather damage, making it ideal for Toronto’s climate.
+</p>
+
+<h2>Customization Options for Windows and Doors</h2>
+
+<p>
+Homeowners in Toronto have a wide range of customization options available when selecting windows and doors. These include frame colors, glass types, hardware finishes, and decorative designs.
+</p>
+
+<p>
+Energy-efficient glass options such as tinted, frosted, or low-E glass can further improve performance and aesthetics.
+</p>
+
+<p>
+Custom sizing ensures a perfect fit for unique architectural designs, enhancing both appearance and functionality.
+</p>
+
+<h2>Maintenance Tips for Windows and Doors</h2>
+
+<p>
+Regular maintenance is essential for ensuring long-lasting performance. Cleaning window glass and door surfaces helps maintain clarity and appearance.
+</p>
+
+<p>
+Inspecting seals and weather stripping can help prevent drafts and energy loss.
+</p>
+
+<p>
+Lubricating hinges and moving parts ensures smooth operation and prevents wear over time.
+</p>
+
+<h2>Choosing the Right Windows and Doors Company in Toronto</h2>
+
+<p>
+Selecting the right company is crucial for ensuring high-quality installation and long-term performance. Homeowners should look for experienced professionals with strong customer reviews and proven expertise.
+</p>
+
+<p>
+A reputable company will offer a wide selection of products, energy-efficient solutions, and warranty protection for peace of mind.
+</p>
+
+<p>
+Proper consultation and transparent pricing are also important factors when choosing a service provider.
+</p>
+
+<h2>Conclusion</h2>
+
+<p>
+Upgrading windows and doors is one of the most effective ways to improve home comfort, energy efficiency, and property value. By understanding the available options, materials, and installation process, homeowners in Toronto can make informed decisions that enhance both functionality and aesthetics. With proper selection and professional installation, modern windows and doors provide long-term benefits that significantly improve overall living quality.
+</p>
+             </div>
+    </section>
+
+    <section id="services" class="container">
+        <h2>Our Services</h2>
+        <div class="services-grid">
+            <div class="service-card">
+                <i class="fas fa-window-maximize"></i>
+                <h3>Window Installation</h3>
+                <p>Professional installation of energy-efficient windows for homes and businesses.</p>
+            </div>
+            <div class="service-card">
+                <i class="fas fa-door-open"></i>
+                <h3>Door Installation</h3>
+                <p>Expert installation of entry doors, patio doors, and more.</p>
+            </div>
+            <div class="service-card">
+                <i class="fas fa-home"></i>
+                <h3>Residential Services</h3>
+                <p>Complete window and door solutions for your home.</p>
+            </div>
+            <div class="service-card">
+                <i class="fas fa-building"></i>
+                <h3>Commercial Services</h3>
+                <p>High-performance windows and doors for commercial properties.</p>
+            </div>
+            <div class="service-card">
+                <i class="fas fa-tools"></i>
+                <h3>Custom Solutions</h3>
+                <p>Tailored window and door designs to meet your specific needs.</p>
+            </div>
+            <div class="service-card">
+                <i class="fas fa-clipboard-check"></i>
+                <h3>Free Estimates</h3>
+                <p>No-obligation quotes for all your window and door projects.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="container">
+        <h2>Contact Us</h2>
+        <div class="contact-block">
+            <p style="text-align: center; max-width: 700px; margin: 0 auto 2rem; color: var(--text-dark);">We service Toronto, Mississauga, Brampton, Hamilton, Markham, Vaughan and more. Call us today to schedule a free estimate!</p>
+            <div class="contact-info" style="text-align: center;">
+                <p><strong>Phone:</strong> (647) 966-4898</p>
+                <p><strong>Email:</strong> info@gtadirect.ca</p>
+                <p><strong>Address:</strong> 1110 Finch Avenue West, Toronto, ON, Canada, M3J 3J4</p>
+            </div>
+            <div style="text-align: center; margin-top: 2rem;">
+                <a href="tel:6479664898" class="btn">Call Now</a>
+            </div>
+        </div>
+        <div class="map">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d5762.407230345279!2d-79.474343!3d43.768632!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x882b2ff6f41b7677%3A0x92069ebb4f4b50ff!2sGTA%20Direct%20Windows%20%26%20Doors!5e0!3m2!1sen!2sus!4v1735371587298!5m2!1sen!2sus" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>About Us</h3>
+                    <p>GTA Direct Windows & Doors manufactures, distributes and installs high-performance windows and doors in the Greater Toronto Area.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Service Areas</h3>
+                    <p>Toronto</p>
+                    <p>Mississauga</p>
+                    <p>Brampton</p>
+                    <p>Hamilton</p>
+                    <p>Markham</p>
+                    <p>Vaughan</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Contact</h3>
+                    <p>(647) 966-4898</p>
+                    <p>info@gtadirect.ca</p>
+                    <p>1110 Finch Ave West</p>
+                    <p>Toronto, ON</p>
+                </div>
+            </div>
+            <div class="copyright">
+                &copy; 2023 GTA Direct Windows & Doors. All rights reserved.
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
